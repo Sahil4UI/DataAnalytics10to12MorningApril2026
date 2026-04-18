@@ -1,0 +1,52 @@
+1.Python. - Programming Language->Programs->set of instructions used to perform particular operation
+
+Python is a high level general purpose programming language
+high level - very easy to learn and implement
+->general purpose:
+1.app dev->mobile,desktop,web
+2.automation
+3.game development
+4.Trending - Data Science(AI) , Data Analytics
+
+1991->Guido Vann Rossum ->Monty’s Python flying circus
+————————————————————
+Python.org->download->install->customize installation
+C->appdata
+———————————————————--
+IDLE - Interactive DEVELOPMENT LEARNING ENV.
+
+VARIABLES AND DATA TYPES:
+x=12
+here x is variable 
+
+Naming Conventions in variable
+1.variable name must not be starting with number or special character(except _)
+2.variable must not contain any special character other than _
+
+#Comment
+
+Data Types:
+1.number - int ,decimal(float),complex number(a+bj)
+where a and b can  be any no
+2.String(text)
+“    ” - single character,single line,one paragraph
+‘’’
+
+‘’’ - multi line string
+
+3.None
+4.Boolean-True/False
+
+Dynamically Typed Programming
+int x =”hey”Wrong
+
+IO - Input and Output 
+Operator
+
+Python has its huge library support
+
+
+
+
+
+
